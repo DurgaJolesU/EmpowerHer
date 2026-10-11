@@ -1,0 +1,348 @@
+/* ========================
+   General Reset
+======================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #f3f0ff, #e0d4ff); /* soft violet gradient */
+  color: #111;
+  line-height: 1.6;
+}
+
+/* ========================
+   Header
+======================== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: #ffffffcc; /* semi-transparent */
+  border-bottom: 1px solid #ddd;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: #7b4cff;
+}
+
+nav ul {
+  list-style: none;
+  display: none;
+  flex-direction: column;
+  position: absolute;
+  top: 60px;
+  right: 30px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+nav ul li {
+  margin: 8px 0;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #111;
+}
+
+nav ul li a.active {
+  font-weight: bold;
+  color: #7b4cff;
+}
+
+#menuBtn {
+  font-size: 1.5rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* ========================
+   Hero Section
+======================== */
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+  background: linear-gradient(135deg, #7b4cff33, #bb99ff33); /* subtle overlay */
+  border-radius: 12px;
+  margin: 20px;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  color: #111;
+}
+
+.hero p {
+  margin: 15px 0;
+  color: #444;
+}
+
+.hero-buttons .btn {
+  margin: 5px;
+}
+
+/* ========================
+   Buttons
+======================== */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 25px;
+  border: 1px solid #7b4cff;
+  background: #fff;
+  color: #7b4cff;
+  text-decoration: none;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.btn.primary {
+  background: #7b4cff;
+  color: #fff;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+/* ========================
+   Stats
+======================== */
+.stats {
+  display: flex;
+  justify-content: space-around;
+  padding: 30px 10px;
+  background: #fff0ff;
+  flex-wrap: wrap;
+  border-radius: 12px;
+  margin: 20px;
+}
+
+.stat {
+  text-align: center;
+  margin: 10px;
+}
+
+.stat strong {
+  display: block;
+  font-size: 1.5rem;
+  color: #7b4cff;
+}
+
+/* ========================
+   Features
+======================== */
+.features {
+  display: flex;
+  justify-content: space-around;
+  padding: 40px 20px;
+  background: linear-gradient(to right, #f7f0ff, #e8d9ff);
+  flex-wrap: wrap;
+  border-radius: 12px;
+  margin: 20px;
+}
+
+.feature {
+  flex: 1;
+  min-width: 220px;
+  margin: 10px;
+  padding: 20px;
+  border-radius: 12px;
+  background: #ffffffcc;
+  border: 1px solid #eee;
+}
+
+.feature h3 {
+  color: #7b4cff;
+  margin-bottom: 10px;
+}
+
+/* ========================
+   CTA Section
+======================== */
+.cta {
+  text-align: center;
+  padding: 50px 20px;
+  background: linear-gradient(to right, #ffd9e8, #ffe0ff);
+  border-radius: 12px;
+  margin: 20px;
+}
+
+.cta h2 {
+  color: #111;
+  margin-bottom: 10px;
+}
+
+.cta p {
+  margin-bottom: 15px;
+  color: #444;
+}
+
+/* ========================
+   Footer
+======================== */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #f7f8fa;
+  font-size: 0.9rem;
+  color: #444;
+}
+
+/* ========================
+   Forms
+======================== */
+.form-section {
+  padding: 30px 20px;
+  background: linear-gradient(135deg, #fff0f5, #f0e6ff);
+  max-width: 600px;
+  margin: 20px auto;
+  border-radius: 12px;
+}
+
+.form-section form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-section label {
+  margin: 10px 0 5px;
+  font-weight: bold;
+}
+
+.form-section input {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+/* ========================
+   Chat Box
+======================== */
+.chat-box {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  background: #f7f8fa;
+  height: 200px;
+  overflow-y: auto;
+  margin-bottom: 10px;
+}
+
+.chat-box p {
+  margin: 5px 0;
+}
+
+/* ========================
+   SOS Button
+======================== */
+.sos {
+  font-size: 1.5rem;
+  padding: 20px 40px;
+  border-radius: 50px;
+  background: #ff4d4d;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+.sos:hover {
+  background: #e60000;
+}
+
+/* ========================
+   Language Buttons
+======================== */
+#englishBtn,
+#tamilBtn {
+  padding: 8px 16px;
+  border-radius: 25px;
+  border: 1px solid #7b4cff;
+  cursor: pointer;
+  transition: 0.3s;
+  margin: 10px;
+}
+
+/* Active Language Button */
+.lang-active {
+  background: #7b4cff; /* violet background */
+  color: #fff;
+}
+
+#englishBtn:hover,
+#tamilBtn:hover {
+  opacity: 0.8;
+}
+
+/* ========================
+   Download Page
+======================== */
+.download-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+  background: linear-gradient(to right, #fff0ff, #e6ccff);
+  flex-wrap: wrap;
+  border-radius: 12px;
+}
+
+.phone-mockup {
+  width: 180px;
+  height: 360px;
+  border: 2px solid #7b4cff;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  margin: 20px;
+  background: #fff;
+  color: #7b4cff;
+}
+
+.download-text {
+  max-width: 400px;
+  margin: 20px;
+  text-align: center;
+}
+
+.download-text h2 {
+  color: #111;
+  margin-bottom: 10px;
+}
+
+.download-text p {
+  margin-bottom: 20px;
+  color: #444;
+}
+
+.download-btn {
+  background: #ff9900;
+  color: #fff;
+  border: none;
+  font-weight: bold;
+  font-size: 1.2rem;
+  padding: 15px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.download-btn:hover {
+  background: #e68a00;
+}

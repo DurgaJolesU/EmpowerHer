@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EmpowerHer - அவசர நிலை</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">EmpowerHer</div>
+    <nav>
+      <button id="menuBtn">☰</button>
+      <ul id="menu">
+        <li><a href="index.html">முகப்பு</a></li>
+        <li><a href="learn.html">மேலும் அறிய</a></li>
+        <li><a href="routine.html">நாட்கட்டமைப்பு திட்டம்</a></li>
+        <li><a href="safety.html">பாதுகாப்பு</a></li>
+        <li><a href="community.html">சமூகம்</a></li>
+        <li><a href="emergency.html" class="active">அவசர நிலை</a></li>
+        <li><a href="language.html">மொழி</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>அவசர உதவி</h1>
+    <p>ஒரே ஸ்பर्शத்தால் உடனடி உதவி பெறுங்கள். EmpowerHer உடன் பாதுகாப்பாக இருங்கள்.</p>
+  </section>
+
+  <!-- SOS Button -->
+  <section class="cta">
+    <button id="sosBtn" class="btn primary sos">🚨 அவசர SOS</button>
+    <p id="sosStatus" style="margin-top:10px; color:red;"></p>
+  </section>
+
+  <!-- Emergency Contacts -->
+  <section class="features">
+    <div class="feature">
+      <h3>போலீஸ் கட்டுப்பாட்டு அறை</h3>
+      <p>டயல்: 100</p>
+    </div>
+    <div class="feature">
+      <h3>பெண்கள் ஹெல்ப்லைன்</h3>
+      <p>டயல்: 1091</p>
+    </div>
+    <div class="feature">
+      <h3>ஆம்புலன்ஸ்</h3>
+      <p>டயல்: 108</p>
+    </div>
+    <div class="feature">
+      <h3>குடும்ப தொடர்பு</h3>
+      <p>+91-9876543210</p>
+    </div>
+  </section>
+
+  <!-- Report Form -->
+  <section class="form-section">
+    <h2>நிகழ்வை அறிக்கை செய்யவும்</h2>
+    <form id="reportForm">
+      <label for="incidentLocation">இடம்</label>
+      <input type="text" id="incidentLocation" required>
+
+      <label for="incidentDesc">விவரம்</label>
+      <input type="text" id="incidentDesc" required>
+
+      <button type="submit" class="btn primary">அறிக்கையை சமர்ப்பிக்கவும்</button>
+    </form>
+    <p id="reportStatus" style="margin-top:10px; color:green;"></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 EmpowerHer. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.</p>
+  </footer>
+</body>
+</html>

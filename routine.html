@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EmpowerHer - நாட்கட்டமைப்பு திட்டம்</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">EmpowerHer</div>
+    <nav>
+      <button id="menuBtn">☰</button>
+      <ul id="menu">
+        <li><a href="index.html">முகப்பு</a></li>
+        <li><a href="learn.html">மேலும் அறிய</a></li>
+        <li><a href="routine.html" class="active">நாட்கட்டமைப்பு திட்டம்</a></li>
+        <li><a href="safety.html">பாதுகாப்பு</a></li>
+        <li><a href="community.html">சமூகம்</a></li>
+        <li><a href="emergency.html">அவசர நிலை</a></li>
+        <li><a href="language.html">மொழி</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>உங்கள் நாட்கட்டமைப்பை திட்டமிடுங்கள்</h1>
+    <p>EmpowerHer நாட்கட்டமைப்பு செயலியுடன் உங்கள் பாதுகாப்பான பாதையை அமைக்கவும்.</p>
+  </section>
+
+  <!-- Routine Planning Form -->
+  <section class="form-section">
+    <form id="routineForm">
+      <label>தொடக்க இடம்</label>
+      <input type="text" id="start" placeholder="தொடக்க இடத்தை உள்ளிடவும்" required>
+
+      <label>இலக்கு</label>
+      <input type="text" id="destination" placeholder="இலக்கை உள்ளிடவும்" required>
+
+      <label>பயண நேரம்</label>
+      <input type="time" id="travelTime" required>
+
+      <label>Mapbox டோக்கன் (பாதை வரைபடத்திற்கு)</label>
+      <input type="text" id="mapToken" placeholder="Mapbox டோக்கனை உள்ளிடவும்">
+
+      <button type="submit" class="btn primary">பாதுகாப்பான பாதையை காணவும்</button>
+    </form>
+  </section>
+
+  <!-- Results -->
+  <section class="features" id="results" style="display:none;">
+    <div class="feature">
+      <h3>தூரம்</h3>
+      <p id="distance">--</p>
+    </div>
+    <div class="feature">
+      <h3>மதிப்பிடப்பட்ட நேரம்</h3>
+      <p id="eta">--</p>
+    </div>
+    <div class="feature">
+      <h3>பாதுகாப்பு மதிப்பெண்</h3>
+      <p id="safety">--</p>
+    </div>
+  </section>
+
+  <!-- Safety Tips -->
+  <section class="cta">
+    <h2>பாதுகாப்பு குறிப்புகள்</h2>
+    <p>கவனமாக இருங்கள், உங்கள் பயணத்தை நம்பகமான தொடர்புகளுடன் பகிருங்கள், தனிமையான பகுதிகளை தவிருங்கள்.</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 EmpowerHer. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.</p>
+  </footer>
+</body>
+</html>
